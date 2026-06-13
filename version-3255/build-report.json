@@ -1,0 +1,38 @@
+{
+  "movies_parsed": 2000,
+  "detail_pages": 2000,
+  "html_pages": 2028,
+  "movie_card_instances": 21549,
+  "baidu_missing_html": [],
+  "jpg_files_in_zip_source": [],
+  "missing_detail_links_in_all_category": [],
+  "sample_player_checks": [
+    {
+      "id": "0001",
+      "has_player": true,
+      "has_hls": true
+    },
+    {
+      "id": "0002",
+      "has_player": true,
+      "has_hls": true
+    },
+    {
+      "id": "0003",
+      "has_player": true,
+      "has_hls": true
+    },
+    {
+      "id": "0004",
+      "has_player": true,
+      "has_hls": true
+    },
+    {
+      "id": "0005",
+      "has_player": true,
+      "has_hls": true
+    }
+  ],
+  "zip_path": "/mnt/data/static_movie_website.zip",
+  "zip_size_bytes": 12771368
+}
